@@ -1,0 +1,26 @@
+
+name: run and uses
+
+on: 
+  workflow_dispatch:
+
+jobs: 
+  build: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: first
+        uses: actions/checkout@v6
+
+      - name: second
+        run: ls -a
+
+  build2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second
+        uses: actions/checkout@v6
+        with:
+          fetch_depth: 0
+        
+      - name: third
+        run: ls -a
