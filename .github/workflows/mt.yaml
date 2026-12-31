@@ -1,0 +1,19 @@
+name: multiple trigger
+
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print info
+        run: |
+          echo "Event name : $GITHUB_EVENT_NAME"   
+          
