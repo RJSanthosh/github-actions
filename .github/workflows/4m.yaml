@@ -1,0 +1,13 @@
+
+name: schedule
+
+on: 
+  schedule: 
+    - cron: '*/2 * * * *'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print info
+        run: |
+          echo "scheduled event name : $GITHUB_EVENT_NAME"
