@@ -2,7 +2,7 @@ name: schedule
 
 on: 
   schedule: 
-    - cron: '2 * * * *'
+    - cron: '* * * * *'
 jobs:
   build:
     runs-on: ubuntu-latest
