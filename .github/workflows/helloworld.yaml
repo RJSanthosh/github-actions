@@ -12,6 +12,6 @@ jobs:
 
       - name: print multiple lines
         run:  |
-        echo "todays runner is $RUNNER_OS"
-        echo "the repo is $GITHUB_REPOSITORY"
+          echo "todays runner is $RUNNER_OS"
+          echo "the repo is $GITHUB_REPOSITORY"
         
